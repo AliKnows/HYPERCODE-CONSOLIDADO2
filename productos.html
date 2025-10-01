@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>HyperMarket</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: #fff;
+        }
+        .navbar {
+            background: #222;
+            color: #fff;
+            padding: 5px 0 0 0;
+            box-sizing: border-box;
+        }
+        .navbar-container {
+            width: 95%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            flex-direction: row;
+        }
+        .navbar-logo {
+            font-weight: 600;
+            font-size: 2em;
+            margin-right: 40px;
+            margin-top: 5px;
+            margin-bottom: 5px;
+        }
+        .navbar-links {
+            display: flex;
+            gap: 20px;
+            margin-top: 10px;
+        }
+        .navbar-links a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1em;
+            padding-bottom: 5px;
+        }
+        .navbar-links a:hover,
+        .navbar-links a.active {
+            font-weight: bold;
+            border-bottom: 3px solid #fff;
+        }
+        .main {
+            width: 90%;
+            margin: 30px auto 0 auto;
+        }
+        .main-img {
+            width: 100%;
+            max-width: 900px;
+            display: block;
+            margin: 0 auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+        }
+        .main-welcome {
+            margin: 40px auto;
+            text-align: center;
+        }
+        .main-welcome h1 {
+            font-size: 2.2em;
+            font-weight: 600;
+        }
+        .main-welcome p {
+            margin-top: 12px;
+            font-size: 1.1em;
+            color: #222;
+        }
+        .footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 24px 0 24px 0;
+            margin-top: 60px;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <span class="navbar-logo">HyperMarket</span>
+            <div class="navbar-links">
+                <a href="index.html" class="active">Inicio</a>
+                <a href="productos.html">Productos</a>
+                <a href="clientes.html">Clientes</a>
+                <a href="categorias.html">Categorías</a>
+            </div>
+        </div>
+    </nav>
+    <div class="main">
+        <img class="main-img" src="https://img.freepik.com/foto-gratis/carrito-compras-productos-oficina_23-2148870931.jpg" alt="Carrito productos oficina">
+        <div class="main-welcome">
+            <h1>Bienvenido a HyperMarket</h1>
+            <p>
+                Administra tus productos, clientes y categorías de manera eficiente y sencilla. 
+                Este sistema está diseñado para ayudarte a organizar tu negocio de forma práctica.
+            </p>
+        </div>
+    </div>
+    <footer class="footer">
+        © 2025 HyperMarket. Todos los derechos reservados.
+    </footer>
+</body>
+</html>
